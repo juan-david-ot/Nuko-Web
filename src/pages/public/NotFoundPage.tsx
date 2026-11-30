@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 
 function NotFoundPage() {
     return (
-        <section className="h-full w-full flex flex-col items-center justify-center gap-6 text-center lg:justify-start lg:pt-40">
+        <section className='h-full w-full flex flex-col items-center justify-center gap-6 text-center lg:justify-start lg:pt-40'>
             <h1 className="text-8xl font-bold tracking-tight">
                 404
             </h1>
